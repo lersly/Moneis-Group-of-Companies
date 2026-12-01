@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore our comprehensive travel and documentation services at Monies Group of Companies - Your Trusted Partner in Ghana">
+    <title>Our Services - Monies Group of Companies</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .service-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+            height: 100%;
+            justify-content: space-between;
+        }
+        .service-card h3 {
+            width: 100%;
+            margin: 15px 0;
+            padding: 0 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+        .service-card p {
+            flex-grow: 1;
+            display: flex;
+            align-items: center;
+            margin: 10px 0 20px;
+            padding: 0 5px;
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+        .service-card .btn-outline {
+            display: inline-block;
+            padding: 10px 20px;
+            margin-top: 15px;
+            border: 2px solid #4a6baf;
+            color: #4a6baf;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+        .service-card .btn-outline:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: #4a6baf;
+            transition: all 0.3s ease;
+            z-index: -1;
+        }
+        .service-card .btn-outline:hover {
+            color: #fff;
+        }
+        .service-card .btn-outline:hover:before {
+            left: 0;
+        }
+        .service-card .service-icon {
+            transition: transform 0.3s ease;
+            display: flex;
+            justify-content: center;
+            width: 100%;
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>Monies Group of Companies</h1>
+            </div>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive solutions for all your travel and documentation needs</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="services-categories">
+                <br>
+                <h2 class="section-title">Documentation Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-passport"></i>
+                        </div>
+                        <h3>Ghanaian Passport (New / Renewal)</h3>
+                        <p>Fast and efficient processing of new passport applications and renewals with minimal hassle and maximum convenience.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Request Assistance</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <h3>Birth Certificate (New / Re-print)</h3>
+                        <p>Assistance with obtaining new birth certificates or re-prints of lost or damaged birth certificates through proper channels.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Request Assistance</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h3>Bank Statement Support</h3>
+                        <p>Professional assistance with preparing and verifying bank statements for visa applications and other official purposes.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Request Assistance</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <br>
+                <h2 class="section-title">Travel & Visa Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-plane"></i>
+                        </div>
+                        <h3>Flight Tickets (All Countries)</h3>
+                        <p>Competitive rates on flights to destinations worldwide with flexible booking options and excellent customer support.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Book Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-globe-europe"></i>
+                        </div>
+                        <h3>Schengen Visa / Work Permit</h3>
+                        <p>Expert guidance through the Schengen visa application process and work permit requirements for European countries.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Apply Now</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <h3>Canada Visa</h3>
+                        <p>Comprehensive support for Canadian visa applications, including visitor, student, and work permits.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Get Started</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <br>
+                <h2 class="section-title">Employment Opportunities</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3>Saudi Direct Employment Jobs</h3>
+                        <p>Access to verified job opportunities in Saudi Arabia with reputable employers across various industries.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>View Positions</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-hard-hat"></i>
+                        </div>
+                        <h3>Jordan Direct Employment Jobs</h3>
+                        <p>Legitimate employment opportunities in Jordan with proper work permits and legal documentation.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Explore Jobs</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>UAE (Dubai) Direct Employment Jobs</h3>
+                        <p>Verified job openings in Dubai with assistance throughout the recruitment and relocation process.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Find Jobs</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-plane-departure"></i>
+                        </div>
+                        <h3>UAE (Dubai) Visit Visa for Employment</h3>
+                        <p>Assistance with obtaining visit visas for employment interviews and job exploration in Dubai.</p>
+                        <a href="contact.html" class="btn btn-outline">
+                            <span>Apply for Visa</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process-section">
+        <div class="container">
+            <br>
+            <h2 class="section-title">Our Process</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <h3>1. Consultation</h3>
+                    <p>We discuss your needs and assess the best approach for your specific requirements.</p>
+                </div>
+                <br>
+                <div class="process-step">
+                    <h3>2. Documentation</h3>
+                    <p>We help you gather and prepare all necessary documents for your application.</p>
+                </div>
+                <br>
+                <div class="process-step">
+                    <h3>3. Submission</h3>
+                    <p>We handle the submission process and follow up with the relevant authorities.</p>
+                </div>
+                <br>
+                <div class="process-step">
+                    <h3>4. Completion</h3>
+                    <p>We deliver the final documents and provide any necessary after-service support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <br>
+            <h2>Ready to Get Started?</h2>
+            <p>Contact us today to learn more about our services and how we can assist you with your travel and documentation needs.</p>
+            <br>
+            <div class="cta-buttons">
+                <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                <a href="tel:+233 268114657 | +233 543152064" class="btn btn-outline"><i class="fas fa-phone"></i> Call Now</a>
+            </div>
+            <br>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Monies Group of Companies</h3>
+                    <p>Your trusted partner in global travel and documentation assistance.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+233268114657" style="color: inherit; text-decoration: none;">+233 26 811 4657</a></p>
+                    <p><i class="fas fa-phone"></i> <a href="tel:+233543152064" style="color: inherit; text-decoration: none;">+233 54 315 2064</a></p>
+                    <p><i class="fas fa-envelope"></i> <a href="mailto:moniesgroup@gmail.com" style="color: inherit; text-decoration: none;">moniesgroup@gmail.com</a></p>
+                    <p><i class="fas fa-map-marker-alt"></i> Accra, Ghana</p>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/233268114657" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Monies Group of Companies. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <a href="#" class="scroll-top"><i class="fas fa-arrow-up"></i></a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
